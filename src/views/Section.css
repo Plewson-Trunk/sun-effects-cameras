@@ -1,0 +1,72 @@
+.Section {
+  /* width: 100%; */
+  height: 100vh;
+  background-image: url('../../public/assets/imgs/Section-background.png');
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.Section::after {
+  position: absolute;
+  content: '';
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 1) 65%,
+    rgba(0, 0, 0, 0.8883928571428571) 66%,
+    rgba(0, 0, 0, 0) 70%
+  );
+  height: 100%;
+  width: 100%;
+  display: block;
+  opacity: 0.7;
+}
+
+.Section-container {
+  height: 80%;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 5%;
+  padding-top: 100px;
+  z-index: 1;
+}
+
+.Section-title {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 5%;
+}
+
+.Section-container__accent {
+  height: auto;
+  width: 10px;
+  margin-right: 10px;
+  border-radius: 2px;
+}
+
+.Section-topic {
+  display: flex;
+  align-self: start;
+  font-size: 54px;
+  text-transform: uppercase;
+}
+
+.Section-list {
+  overflow: auto;
+  direction: rtl;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.shadow::after {
+  content: ""; /* Necessary for a pseudo-element */
+  position: absolute;
+  bottom: 0;
+  left: 110px;
+  width: 55%; /* Ensures the gradient covers the full width of the container */
+  height: 150px; /* Height of the fading effect */
+  /* background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgb(0, 0, 0)); */
+  background: linear-gradient(0deg, rgba(0,0,0,1) 20%, rgba(0,0,0,0.4) 70%, rgba(0,0,0,0) 100%);
+  pointer-events: none; /* Ensures it doesn't interfere with user interactions */
+}

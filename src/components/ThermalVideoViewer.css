@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #99827f; /* Dark background */
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 1000px;
+  margin: 20px auto;
+}
+
+.videoContainer {
+  border: 4px solid #ffdcd6; /* Blue border */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  background-color: #ffdcd6;
+  border-radius: 8px;
+}
+
+.video {
+  width: auto;
+  height: 750px;
+  object-fit: contain;
+  border-radius: 30px;
+  /* Example styling: */
+  /* filter: brightness(1.1) contrast(1.05); */
+}
+
+.status {
+  margin-top: 15px;
+  color: #ccaeaa;
+  font-size: 1.1em;
+}

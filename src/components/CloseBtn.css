@@ -1,0 +1,9 @@
+.CloseBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 70px;
+    border: solid 2px #fff;
+    border-left: solid 9px #fff;
+}

@@ -1,0 +1,16 @@
+.TopicList {        
+    text-align: left;
+}
+
+.TopicList-container {
+    /* font-size: 36px; */
+    direction: ltr;
+}
+
+.TopicList-topic-accent {
+    height: 8px;
+    width: 84px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+

@@ -1,0 +1,34 @@
+.Home {
+  height: 1080px;
+  width: 1920px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+}
+
+
+.Home-container {
+  height: 70%;
+  width: 100%;
+  margin-left: 150px;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.Home-header {
+  font-size: 54px;
+  display: flex;
+  text-transform: uppercase;
+  margin-bottom: 70px;
+}
+
+.Home-title__accent {
+  height: auto;
+  min-width: 10px;
+  margin-right: 10px;
+  border-radius: 2px;
+}
+

@@ -1,0 +1,53 @@
+:root {
+  --contrast-color: #fffb00;
+  --font-component: 0px;
+}
+
+.header-font {
+  font-size: calc(54px + var(--font-component));
+}
+.section-font {
+  font-size: calc(28px + var(--font-component));
+}
+.topic-font {
+  font-size: calc(36px + var(--font-component));
+}
+.content-font {
+  font-size: calc(16px + var(--font-component));
+}
+
+.photocaption-font {
+  font-size: calc(13px + var(--font-component));
+}
+
+body {
+  font-family: "Barlow-Medium", sans-serif;
+}
+
+#root {
+  width: 1080px;
+  height: 1920px;
+  text-align: center;
+  overflow: hidden;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #322132;
+  background-image: url('/content/background.png');
+  background-size: cover;
+}
+
+.font-transition {
+  transition:
+    font-size linear 200ms,
+    color ease 300ms;
+}
+
+.background-transition {
+  transition: background-color ease 300ms;
+}
+
+::-webkit-scrollbar-thumb {
+  transition: background-color 3000ms ease;
+}

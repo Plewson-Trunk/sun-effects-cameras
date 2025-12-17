@@ -1,0 +1,68 @@
+body {
+  width: 1080px;
+  height: 1920px;
+  margin: 0;
+  user-select: none;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #000;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+@font-face {
+  font-family: 'Barlow-Medium';
+  src: 
+    local('Barlow-Medium'),
+    url(../public/assets/fonts/Barlow-Medium.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Barlow-Regular';
+  src: 
+    local('Barlow-Regular'),
+    url(../public/assets/fonts/Barlow-Medium.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src:
+    local('Rubik'),
+    url(../public/assets/fonts/Rubik-VariableFont_wght.ttf) format('truetype');
+  font-weight: regular;
+}
+
+@font-face {
+  font-family: 'Rubik-Italic';
+  src:
+    local('Rubik'),
+    url(../public/assets/fonts/Rubik-Italic-VariableFont_wght.ttf) format('truetype');
+  font-weight: regular;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src:
+    local('Poppins'),
+    url(../public/assets/fonts/Poppins-Regular.ttf) format('truetype');
+  font-weight: regular;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src:
+    local('Poppins'),
+    url(../public/assets/fonts/Poppins-Medium.ttf) format('truetype');
+  font-weight: medium;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src:
+    local('Poppins'),
+    url(../public/assets/fonts/Poppins-Bold.ttf) format('truetype');
+  font-weight: bold;
+}

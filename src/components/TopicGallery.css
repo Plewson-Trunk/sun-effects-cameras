@@ -1,0 +1,32 @@
+.TopicGallery-container::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
+}
+
+.TopicGallery-container {
+  width: 100%;
+  position: relative;
+  left: -17px;  
+}
+
+.TopicGallery-container img {
+  width: 735px;
+  height: 460px;
+  object-fit: cover;
+}
+
+
+.TopicGallery-section-caption {
+  margin-left: 17px;
+  font-size: 28px;
+  text-transform: uppercase;
+  text-align: left;
+}
+
+.TopicGallery-section__accent {
+  margin-left: 17px;
+  background-color: #fff;
+  height: 8px;
+  width: 84px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}

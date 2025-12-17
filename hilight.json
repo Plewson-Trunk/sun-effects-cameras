@@ -1,0 +1,12 @@
+{
+  "serialPortEnable": false,
+  "serialPortOptions": {
+    "port": "COM3",
+    "baudRate": 115200,
+    "delimiter": "\r\n"
+  },
+  "externalAdvert": false,
+  "externalAdvertUrl": "http://localhost:1880/get-advert",
+  "externalAdvertTime": 0,
+  "externalAdvertDelay": 300
+}

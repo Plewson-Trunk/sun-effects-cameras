@@ -1,0 +1,28 @@
+.Nav {
+  width: 100%;
+  position: fixed;
+  top: 40px;
+  left: 40px;
+  display: flex; 
+  z-index: 1;
+}
+
+.left-menu {
+  display: flex;  
+  width: 50%;
+  column-gap: 20px;
+}
+
+.lang-menu {
+  display: flex;
+  column-gap: 20px;
+  margin-left: 20px;
+}
+
+.right-menu {
+  position:fixed;
+  display: flex;
+  column-gap: 20px;
+  right: 40px;
+}
+
