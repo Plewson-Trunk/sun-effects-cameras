@@ -4,6 +4,9 @@ import TopicGallery from '../components/TopicGallery';
 import { useAppContext } from '../context/app-data/useAppContext';
 import { ThemeContext } from '../context/theme/Theme';
 import { motion } from 'motion/react';
+import ThemalVideoViewer from '../components/ThermalVideoViewer';
+import DualStreamCamera from '../components/DualCameraStream';
+
 
 import './Home.css';
 
@@ -27,36 +30,11 @@ function Home() {
   };
 
   return (
-    <motion.div
-      className="Home"
-      variants={pageVariants}
-      initial="initial"
-      animate="animate"
-      exit="exit"
-    >
-      <div className="Home-container">
-        <div className="Home-header header-font ">
-          <div
-            className="Home-title__accent background-transition"
-            style={{ backgroundColor: theme === 'normal' ? '#fff' : 'var(--contrast-color)' }}
-          />
-          <div
-            style={{
-              color: theme === 'normal' ? '#fff' : 'var(--contrast-color)',
-              transition: 'color ease 300ms, font-size linear 200ms ',
-            }}
-          >
-            {home.title}
-          </div>
-        </div>
-        <TopicGallery
-          goToSection={goToSection}
-          home={home}
-          accentColors={accentColors}
-          contrastColor={contrastColor}
-        />
-      </div>
-    </motion.div>
+  <div>
+    <ThemalVideoViewer />
+    <DualStreamCamera />
+    
+  </div>
   );
 }
 

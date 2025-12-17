@@ -8,7 +8,8 @@ import { AnimatePresence } from 'framer-motion';
 import Nav from '../components/Nav';
 import { useIdle } from '@uidotdev/usehooks';
 import Screensaver from '../components/Screensaver';
-import ThermalVideoViewer from '../components/ThermalVideoViever';
+import ThermalVideoViewer from '../components/ThermalVideoViewer';
+import DualStreamCamera from '../components/DualCameraStream';
 
 function AnimatedRoutes(props) {
   const location = useLocation();
@@ -42,7 +43,7 @@ function AnimatedRoutes(props) {
       {/* <AnimatePresence mode="wait"> */}
       <AnimatePresence>
         <Routes location={location} key={location.key}>
-          <Route path="/" element={<ThermalVideoViewer />} />
+          <Route path="/" element={<Home />} />          
           <Route path="/section" element={<Section />} />
           <Route path="/presentation" element={<Presentation />} />          
         </Routes>
